@@ -1,5 +1,3 @@
-# **Problemas y dificultades encontradas**
-
 ## Heroku
 * Múltiples errores al hacer el deploy a Heroku que nos han ralentizado mucho, teniendo que crear de nuevo otro proyecto en un nuevo repositorio.
 * No se mostraba la página principal con todas las contribuciones y salía el siguiente error: "We're sorry, but something went wrong."
